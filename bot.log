@@ -1,0 +1,12 @@
+2026-03-25 16:06:49,186 - INFO - Request: BTCUSDT, BUY, MARKET, 0.01, None
+2026-03-25 16:06:49,186 - ERROR - Error: API Secret required for private endpoints
+2026-03-25 16:12:45,018 - INFO - Request: BTCUSDT, BUY, MARKET, 0.01, None
+2026-03-25 16:12:46,196 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-03-25 16:20:09,527 - INFO - Request: BTCUSDT, SELL, LIMIT, 0.01, 60000.0
+2026-03-25 16:20:10,970 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-03-25 16:27:24,647 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.01, None
+2026-03-25 16:27:25,375 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-25 16:34:08,923 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.01, None
+2026-03-25 16:34:08,923 - ERROR - Error placing order: API Secret required for private endpoints
+2026-03-25 16:34:26,392 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.01, 60000.0
+2026-03-25 16:34:26,392 - ERROR - Error placing order: API Secret required for private endpoints
